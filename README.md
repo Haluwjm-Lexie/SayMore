@@ -15,6 +15,15 @@ npm install
 npm run dev        # http://localhost:4310
 ```
 
+### 双击启动（Windows）
+
+双击项目根目录的 `启动.bat`：自动检查 4310 端口，未运行则启动开发服务器，并在约 5 秒后自动打开浏览器。黑色窗口保持开启，关闭即停止服务。
+
+手动打开方式：打开 PowerShell → `cd G:\talkai` → `npm run dev` → 终端出现 `✓ Ready in ...` 后访问 http://localhost:4310 。
+
+> 这是 Next.js 应用，不能像单个 `.html` 文件那样双击直接打开，必须有一个本地服务在运行（`启动.bat` 就是替你完成这一步）。
+> 手机预览：电脑与手机连同一 Wi-Fi，访问终端打印的 `Network:` 地址（如 `http://10.10.1.52:4310`）。
+
 其他命令：
 
 ```bash
