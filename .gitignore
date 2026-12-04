@@ -1,0 +1,19 @@
+# dependencies
+node_modules/
+.e2e/node_modules/
+
+# build output
+.next/
+out/
+dist/
+
+# logs & local
+dev.log
+*.log
+
+# dev-only artifacts
+.shots/
+.chrome-*/
+
+# bundles
+*.bundle
