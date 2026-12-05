@@ -1,7 +1,11 @@
+const fs = require('node:fs');
+const path = require('node:path');
 const { chromium } = require('playwright-core');
 
 const BASE = 'http://localhost:4310';
-const CHROME = 'C:/Program Files/Google/Chrome/Application/chrome.exe';
+const CHROME = process.env.CHROME_PATH || 'C:/Program Files/Google/Chrome/Application/chrome.exe';
+const shots = path.resolve(__dirname, '../.shots');
+fs.mkdirSync(shots, { recursive: true });
 
 (async () => {
   const browser = await chromium.launch({ executablePath: CHROME, headless: true });
@@ -25,7 +29,7 @@ const CHROME = 'C:/Program Files/Google/Chrome/Application/chrome.exe';
     window.webkitSpeechRecognition = undefined;
   });
 
-  const shot = async (name) => page.screenshot({ path: `G:/talkai/.shots/e2e-${name}.png` });
+  const shot = async (name) => page.screenshot({ path: path.join(shots, `e2e-${name}.png`) });
   const step = (s) => console.log('STEP ' + s);
 
   step('home');
@@ -106,7 +110,7 @@ const CHROME = 'C:/Program Files/Google/Chrome/Application/chrome.exe';
   await page.getByText(/立即开通 · ¥/).click();
   await page.waitForTimeout(1800);
   console.log('PAYMENT url:', page.url());
-  const stored = await page.evaluate(() => localStorage.getItem('talkai-store-v1'));
+  const stored = await page.evaluate(() => localStorage.getItem('saymore-store-v1'));
   console.log('PRO persisted:', stored ? JSON.parse(stored).state.isPro : 'none');
   await shot('after-pay');
 

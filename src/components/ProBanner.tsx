@@ -10,7 +10,7 @@ export function ProBanner({ className }: { className?: string }) {
 
   useEffect(() => {
     try {
-      const until = Number(localStorage.getItem('talkai-banner-until') ?? 0);
+      const until = Number(localStorage.getItem('saymore-banner-until') ?? 0);
       setVisible(Date.now() > until);
     } catch {
       setVisible(true);
@@ -22,7 +22,7 @@ export function ProBanner({ className }: { className?: string }) {
     e.stopPropagation();
     setVisible(false);
     try {
-      localStorage.setItem('talkai-banner-until', String(Date.now() + 7 * 86400000));
+      localStorage.setItem('saymore-banner-until', String(Date.now() + 7 * 86400000));
     } catch {}
   };
 

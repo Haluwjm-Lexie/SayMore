@@ -4,7 +4,7 @@ import { useEffect, useState } from 'react';
 
 export function toast(message: string) {
   if (typeof window === 'undefined') return;
-  window.dispatchEvent(new CustomEvent('talkai-toast', { detail: message }));
+  window.dispatchEvent(new CustomEvent('saymore-toast', { detail: message }));
 }
 
 export function Toaster() {
@@ -17,8 +17,8 @@ export function Toaster() {
       setItems((prev) => [...prev.slice(-2), { id, text: detail }]);
       setTimeout(() => setItems((prev) => prev.filter((x) => x.id !== id)), 2200);
     };
-    window.addEventListener('talkai-toast', handler);
-    return () => window.removeEventListener('talkai-toast', handler);
+    window.addEventListener('saymore-toast', handler);
+    return () => window.removeEventListener('saymore-toast', handler);
   }, []);
 
   return (

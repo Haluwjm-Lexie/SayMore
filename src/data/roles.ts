@@ -115,7 +115,7 @@ export const roles: Role[] = [
   {
     id: 'alicia',
     code: 'alicia',
-    name: 'TalkAI助教Alicia',
+    name: 'SayMore助教Alicia',
     shortName: 'Alicia',
     tags: ['全能', '学习助手', '学习伙伴'],
     intro: '超级全能的语言学习伙伴。',
@@ -228,7 +228,7 @@ export const roles: Role[] = [
     name: 'AI外教Mira',
     shortName: 'Mira',
     tags: ['学习聊天搭子', '幽默风趣', '多语言'],
-    intro: 'TalkAI练口语的官方AI外教Mira，来自中国，她是行走的百科全书，也是最有趣的聊天搭子。',
+    intro: 'SayMore练口语的官方AI外教Mira，来自中国，她是行走的百科全书，也是最有趣的聊天搭子。',
     level: 'intermediate',
     levelLabel: '中级',
     accent: 'en-US',

@@ -6,7 +6,7 @@ import { LayoutGrid, ListChecks, MessageCircleMore, User, Users } from 'lucide-r
 import { cn } from '@/lib/utils';
 
 const tabs = [
-  { href: '/discover', label: 'TalkAI', icon: MessageCircleMore },
+  { href: '/discover', label: 'SayMore', icon: MessageCircleMore },
   { href: '/home', label: '练口语', icon: LayoutGrid },
   { href: '/courses', label: 'AI精讲课', icon: ListChecks },
   { href: '/roles', label: '角色', icon: Users },

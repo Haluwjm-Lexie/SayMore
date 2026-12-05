@@ -230,7 +230,7 @@ export const useApp = create<AppState>()(
       addCoin: (n) => set((s) => ({ coin: s.coin + n })),
     }),
     {
-      name: 'talkai-store-v1',
+      name: 'saymore-store-v1',
       skipHydration: true,
       storage: createJSONStorage(() => localStorage),
       partialize: (s) => {

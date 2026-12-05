@@ -142,7 +142,7 @@ export default function SettingsPage() {
           <div className="flex items-center justify-between border-t border-line/70 px-4 py-3.5">
             <div className="flex items-center gap-2">
               <Sparkles size={16} className="text-ink3" />
-              <span className="text-[14px]">关于 TalkAI</span>
+              <span className="text-[14px]">关于 SayMore</span>
             </div>
             <span className="text-[12px] text-ink3">v1.0.0</span>
           </div>
@@ -166,7 +166,7 @@ export default function SettingsPage() {
           onClick={() => setGoalOpen(true)}
           className="mt-2 w-full text-center text-[10px] text-ink3"
         >
-          TalkAI 练口语 · 仅用于学习演示
+          SayMore 练口语 · 仅用于学习演示
         </button>
       </div>
     </div>

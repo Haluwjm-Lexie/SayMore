@@ -67,7 +67,7 @@ export default function MePage() {
                 <div>
                   <div className="flex items-center gap-1.5 text-[17px] font-semibold">
                     <span className="text-gold">◇</span>
-                    {isPro ? 'TalkAI Pro 已开通' : '开通 TalkAI Pro'}
+                    {isPro ? 'SayMore Pro 已开通' : '开通 SayMore Pro'}
                   </div>
                   <div className="mt-1 text-[12px] text-proInk/70">
                     {isPro ? `有效期至 ${proExpire} · 点击管理订阅` : '解锁无限对话 & AI情景课'}
@@ -192,7 +192,7 @@ export default function MePage() {
         </div>
 
         <p className="mt-5 text-center text-[11px] text-ink3">
-          TalkAI 练口语 v1.0 · 内容由 AI 生成，请核实关键信息
+          SayMore 练口语 v1.0 · 内容由 AI 生成，请核实关键信息
         </p>
       </div>
 

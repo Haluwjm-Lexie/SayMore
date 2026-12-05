@@ -50,7 +50,7 @@ function PaywallInner() {
     setTimeout(() => {
       buyPro();
       setPaying(false);
-      toast(`已开通 TalkAI PRO · ${plan.label}`);
+      toast(`已开通 SayMore PRO · ${plan.label}`);
       router.push('/me');
     }, 900);
   };
@@ -64,7 +64,7 @@ function PaywallInner() {
         <button onClick={() => router.back()} aria-label="关闭" className="press -ml-1 rounded-full p-1">
           <X size={22} />
         </button>
-        <span className="text-[13px] text-white/70">TalkAI PRO</span>
+        <span className="text-[13px] text-white/70">SayMore PRO</span>
         <Link href="/me" className="text-[12px] text-white/60">
           恢复购买
         </Link>
@@ -73,7 +73,7 @@ function PaywallInner() {
       <div className="scroll-y flex-1 px-4 pb-6">
         <div className="flex items-center gap-2 pt-2 text-[#E8C87A]">
           <Crown size={20} />
-          <span className="text-[12px] tracking-[0.18em]">TALKAI PRO</span>
+          <span className="text-[12px] tracking-[0.18em]">SAYMORE PRO</span>
         </div>
         <h1 className="mt-2 text-[27px] font-bold leading-9 text-white">
           {isPro ? '你已是 PRO 会员' : copy?.title ?? '把英语练成你的第二本能'}

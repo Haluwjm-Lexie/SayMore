@@ -4,7 +4,7 @@ import { Toaster } from '@/components/ui/Toast';
 import { StoreBoot } from '@/components/StoreBoot';
 
 export const metadata: Metadata = {
-  title: 'TalkAI 练口语',
+  title: 'SayMore 练口语',
   description: '跟人设化 AI 外教开口说英语：语音对话、逐轮纠错、双版本改写、学习报告。',
 };
 

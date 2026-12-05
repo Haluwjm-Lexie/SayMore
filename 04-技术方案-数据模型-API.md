@@ -1,4 +1,6 @@
-# TalkAI 练口语 · 技术方案 / 数据模型 / API
+# SayMore 练口语 · 技术方案 / 数据模型 / API
+
+> 来源说明：基于 TalkAI 竞品逆向研究的 SayMore 学习原型；截图中的原品牌与功能为竞品参考，文档所述规划不等同于当前实现。
 
 > 目标：一份能直接照着写代码的技术说明。含选型、实时语音链路、表结构、接口契约、成本与合规。
 
@@ -436,7 +438,7 @@ CREATE INDEX idx_roles_cat ON roles(category, sort_weight DESC) WHERE status = 1
 
 ### 6.2 WebSocket 协议
 
-连接：`wss://api.talkai.app/ws?token=...&conversation_id=...`
+连接：`wss://api.example.com/ws?token=...&conversation_id=...`
 
 **上行（client → server）**
 

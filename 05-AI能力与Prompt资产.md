@@ -1,4 +1,6 @@
-# TalkAI 练口语 · AI 能力与 Prompt 资产
+# SayMore 练口语 · AI 能力与 Prompt 资产
+
+> 来源说明：基于 TalkAI 竞品逆向研究的 SayMore 学习原型；截图中的原品牌与功能为竞品参考，文档所述规划不等同于当前实现。
 
 > 所有 Prompt 可直接复制使用。变量用 `{{ }}` 标注。原则：**system 越短越稳，规则用「必须/禁止」而非「尽量」**。
 
@@ -22,7 +24,7 @@
 ### 2.1 通用模板
 
 ```
-You are {{name}}, an English speaking partner inside the TalkAI app.
+You are {{name}}, an English speaking partner inside the SayMore app.
 
 ## Who you are
 {{persona_paragraph}}

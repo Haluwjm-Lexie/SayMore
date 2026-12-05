@@ -1,7 +1,9 @@
-# TalkAI 练口语 · 可运行高保真 Demo
+# SayMore 练口语 · 可运行高保真 Demo
 
 按 `01–06` 产品文档与 `ui/` 下 17 张真机截图实现的移动端 Web Demo：
 **中文界面 + 英文对话**，430 × 932 手机画布，桌面居中显示手机外壳，窄屏自动全屏。
+
+> **作品集定位：Education Project 002。** 本项目是基于 TalkAI 竞品逆向资料的学习型原型，并非其官方产品或独立原创商业成品。`ui/` 和历史提交包含第三方参考截图，公开发布前须确认授权或清理相关素材与历史。当前对话与纠错为规则及模板模拟，未接入真实 LLM；支付为模拟，未实现真实后端。产品文档中的规划不代表已交付。
 
 > 所有代码、数据、样式均在本目录内。无需后端、无需 API Key，`npm install && npm run dev` 即可完整体验。
 
@@ -10,7 +12,7 @@
 ## 一、快速开始
 
 ```bash
-cd G:\talkai
+cd "你的 SayMore 项目目录"
 npm install
 npm run dev        # http://localhost:4310
 ```
@@ -19,7 +21,7 @@ npm run dev        # http://localhost:4310
 
 双击项目根目录的 `启动.bat`：自动检查 4310 端口，未运行则启动开发服务器，并在约 5 秒后自动打开浏览器。黑色窗口保持开启，关闭即停止服务。
 
-手动打开方式：打开 PowerShell → `cd G:\talkai` → `npm run dev` → 终端出现 `✓ Ready in ...` 后访问 http://localhost:4310 。
+手动打开方式：打开 PowerShell → `cd "你的 SayMore 项目目录"` → `npm run dev` → 终端出现 `✓ Ready in ...` 后访问 http://localhost:4310 。
 
 > 这是 Next.js 应用，不能像单个 `.html` 文件那样双击直接打开，必须有一个本地服务在运行（`启动.bat` 就是替你完成这一步）。
 > 手机预览：电脑与手机连同一 Wi-Fi，访问终端打印的 `Network:` 地址（如 `http://10.10.1.52:4310`）。
@@ -27,7 +29,7 @@ npm run dev        # http://localhost:4310
 其他命令：
 
 ```bash
-npm run build      # 生产构建（已通过类型检查）
+npm run build      # 生产构建（本次改名后需重新验证）
 npm run start      # 以生产模式启动，端口 4310
 ```
 
@@ -61,7 +63,7 @@ npm run start      # 以生产模式启动，端口 4310
 | `/onboarding` | 3 步引导：目标 → 水平 → 口音，可跳过 |
 | `/paywall` | 会员页：4 档套餐（月 38 / 季 88 / 年 268 / 终身 498）、权益、场景化文案、模拟支付 |
 
-底部 5 个 Tab：**TalkAI（对话）/ 练口语 / AI精讲课 / 角色 / 我的**，与截图高亮一致。
+底部 5 个 Tab：**SayMore（对话）/ 练口语 / AI精讲课 / 角色 / 我的**，与截图高亮一致。
 
 ---
 
@@ -70,7 +72,7 @@ npm run start      # 以生产模式启动，端口 4310
 - **纠错引擎** `src/lib/corrections.ts`：20+ 条正则规则覆盖时态、主谓一致、中式表达、介词、用词、动词形式、单复数、冠词、大小写；输出 `issues / simple / business / pronunciation / praise`。商务版由正式化替换 + 话题尾句生成，PRO 用户可见。
 - **回复引擎** `src/lib/reply.ts`：按角色风格（kid / animal / examiner / coach / slang / sassy / friendly / assistant）+ 话题关键词生成追问；中文输入会被温柔推回英语；雅思考官按 Part 1 节奏追问。
 - **语音** `src/lib/speech.ts`：优先使用浏览器 `SpeechRecognition`；不支持或权限失败时自动进入「示例语音」模拟，保证对话流程永远能继续。朗读使用 `speechSynthesis`，支持美 / 英 / 澳口音与 0.8–1.2 倍速。
-- **状态持久化** `src/lib/store.ts`：Zustand `persist`，key `talkai-store-v1`，保存 isPro、收藏、设置、词书进度、练习记录、连胜、金币、额度日期等。为避免 SSR 水合不一致，使用 `skipHydration` + `StoreBoot` 在客户端手动 rehydrate。
+- **状态持久化** `src/lib/store.ts`：Zustand `persist`，key `saymore-store-v1`，保存 isPro、收藏、设置、词书进度、练习记录、连胜、金币、额度日期等。为避免 SSR 水合不一致，使用 `skipHydration` + `StoreBoot` 在客户端手动 rehydrate。
 - **额度**：免费每日 20 轮，按日期自动重置；PRO 无限。额度用尽时输入区变为开通入口。
 - **练习闭环**：对话 → 每轮纠错 → 结束确认 → 报告 → 再练一次 / 去学课程；对话来源可为角色、首页、话题、情景、课程。
 
@@ -82,7 +84,7 @@ npm run start      # 以生产模式启动，端口 4310
 
 1. **页面左右边距 16px**（文档写 28pt）：截图中内容区更贴近屏幕边缘。
 2. **角色卡是整幅渐变 + 右侧大表情 + 右下绿色电话键**，不是白底小头像卡；文档后附的 v2 校正也支持这一点。
-3. **对话页保留底部 TabBar**，并把首个 Tab「TalkAI」设为高亮（对应截图 -9）。
+3. **对话页保留底部 TabBar**，并把首个 Tab「SayMore」设为高亮（对应截图 -9）。
 4. **桌面预览增加模拟 iOS 状态栏**；移动端使用真实安全区。
 5. **开发端口固定 4310**，避免与本机其他 3000 端口项目冲突。
 6. **本地无真实支付 / 登录**：会员开通是模拟成功，不产生扣费；退出登录仅提示。
@@ -122,7 +124,7 @@ npm run start      # 以生产模式启动，端口 4310
 ## 七、目录结构
 
 ```
-G:\talkai
+SayMore/
 ├─ src/app/             # 页面路由（App Router）
 │  ├─ home, discover, roles, role/[id]
 │  ├─ chat/[roleId], report/[id]
