@@ -1,5 +1,12 @@
 # SayMore 练口语 · 可运行高保真 Demo
 
+![Claude](https://img.shields.io/badge/Claude-Prototype%20Development-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+
+> 基于 Claude 辅助开发的英语口语原型，开展产品设计与迭代。
+
 按 `01–06` 产品文档与 `ui/` 下 17 张真机截图实现的移动端 Web Demo：
 **中文界面 + 英文对话**，430 × 932 手机画布，桌面居中显示手机外壳，窄屏自动全屏。
 
